@@ -5,9 +5,9 @@
 
 A curated list of Model Context Protocol (MCP) servers for Claude, Cursor, VS Code and other AI clients. Browse every server with logos, tools, auth requirements and per-client install configs on **[bestmcpservers.ai](https://bestmcpservers.ai)**.
 
-This list has **84 servers** (65 official vendor servers and 19 community servers). Servers are sorted by GitHub stars, highest first. `Official` marks a server published by the vendor of the product it connects to. Star counts are from GitHub as of 2026-12-13; where a server lives inside a larger product repo, the count is the parent repo's and is marked *(parent repo)*.
+This list has **85 servers** (66 official vendor servers and 19 community servers). Servers are sorted by GitHub stars, highest first. `Official` marks a server published by the vendor of the product it connects to. Star counts are from GitHub as of 2026-12-13; where a server lives inside a larger product repo, the count is the parent repo's and is marked *(parent repo)*.
 
-Know a server that belongs here? [Submit it](#how-to-submit).
+Know a server that belongs here? **[Submit it with a pull request](#how-to-submit)** and it can be listed here and on **[bestmcpservers.ai](https://bestmcpservers.ai)**.
 
 ## Contents
 
@@ -20,12 +20,13 @@ Know a server that belongs here? [Submit it](#how-to-submit).
 - [AI & Agents](#ai--agents) (5)
 - [Files & Documents](#files--documents) (5)
 - [Monitoring & Observability](#monitoring--observability) (5)
-- [Design, Image & Media](#design-image--media) (3)
+- [Design, Image & Media](#design-image--media) (4)
 - [Finance & Payments](#finance--payments) (3)
 - [Communication & Messaging](#communication--messaging) (2)
 - [Maps, Travel & Weather](#maps-travel--weather) (1)
 - [Security](#security) (1)
 - [How to submit](#how-to-submit)
+- [Badge for your README](#badge-for-your-readme)
 - [Inclusion criteria](#inclusion-criteria)
 - [Data and contributing](#data-and-contributing)
 - [License](#license)
@@ -156,6 +157,7 @@ Design tools, image, audio and video.
 - **[tldraw MCP](https://bestmcpservers.ai/servers/tldraw)** · `Official` · [GitHub](https://github.com/tldraw/tldraw) · ★ 51,841 (parent repo) — An interactive tldraw canvas for agents, via the MCP app spec.
 - **[AntV Chart MCP](https://bestmcpservers.ai/servers/antv-chart)** · [GitHub](https://github.com/antvis/mcp-server-chart) · ★ 4,442 — Generate charts and diagrams with AntV through MCP tools.
 - **[Figma MCP](https://bestmcpservers.ai/servers/figma)** · `Official` · [GitHub](https://github.com/figma/mcp-server-guide) · ★ 2,629 — Give coding agents design context from your Figma files.
+- **[MartLLM MCP](https://bestmcpservers.ai/servers/martllm)** · `Official` · [GitHub](https://github.com/AL-Global-Org/martllm) · ★ 1 — Price an image, video, music or speech call on a market of sellers, then run it under a spend ceiling.
 
 ## Finance & Payments
 
@@ -170,7 +172,7 @@ Payments, accounting and market data.
 Slack, email, chat and messaging platforms.
 
 - **[Resend MCP](https://bestmcpservers.ai/servers/resend)** · `Official` · [GitHub](https://github.com/resend/resend-mcp) · ★ 592 — Send and receive email and manage contacts through Resend.
-- **[LinkedCamp MCP](None)** · `Official` · [GitHub](https://github.com/LinkedCamp/linkedcamp-mcp) · ★ 1 — Remote MCP server for LinkedIn and email outreach: campaigns, sequences, leads, unified inbox and analytics.
+- **[LinkedCamp MCP](https://github.com/LinkedCamp/linkedcamp-mcp)** · `Official` · [GitHub](https://github.com/LinkedCamp/linkedcamp-mcp) · ★ 1 — Remote MCP server for LinkedIn and email outreach: campaigns, sequences, leads, unified inbox and analytics.
 
 ## Maps, Travel & Weather
 
@@ -194,6 +196,18 @@ There are two ways to suggest a server:
 To fix or report an existing listing, [open an update issue](https://github.com/Partridge12/best-mcp-servers/issues/new?template=update-listing.yml).
 
 Every submission is reviewed by a maintainer. Meeting the criteria does not guarantee a listing.
+
+## Badge for your README
+
+Once your server is listed, you can optionally add this badge to your own README so users can find its install configs on bestmcpservers.ai:
+
+[![Listed on BestMCPServers.ai](https://img.shields.io/badge/Listed%20on-BestMCPServers.ai-2563eb)](https://bestmcpservers.ai)
+
+```markdown
+[![Listed on BestMCPServers.ai](https://img.shields.io/badge/Listed%20on-BestMCPServers.ai-2563eb)](https://bestmcpservers.ai)
+```
+
+To link straight to your listing, swap the URL for `https://bestmcpservers.ai/servers/<your-slug>`. The badge is optional and never a condition of listing.
 
 ## Inclusion criteria
 
